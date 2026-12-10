@@ -1,0 +1,11 @@
+{
+  "name": "電腦刷題・司法四等執達員",
+  "short_name": "電腦刷題",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ed",
+  "theme_color": "#17324d",
+  "lang": "zh-Hant",
+  "description": "司法四等執達員 Windows 快速刷題版"
+}

@@ -1,0 +1,52 @@
+司法四等隨身刷題室 V2（Windows + iPhone）
+================================================
+
+一、版本內容
+- windows/index.html：Windows 桌面寬版，適合 Edge / Chrome。
+- iphone/index.html：iPhone 觸控隨身版，Safari 加入主畫面後可像 App 一樣開啟。
+- 每回合固定隨機 5 題。
+- 歷屆官方來源索引範圍：民國 111～115 年（以官方資料庫實際存在的執達員年度為準）。
+- 六科、即時公布／整回合公布、錯題、收藏、筆記、統計、間隔複習、JSON 備份匯入。
+
+二、Windows 最快使用方式（不用安裝）
+1. 解壓縮本 ZIP。
+2. 打開「windows」資料夾。
+3. 雙擊 index.html，選 Edge 或 Chrome 開啟。
+4. 將網頁加入書籤即可。資料會存在這個瀏覽器的本機儲存空間。
+
+Windows 安裝成桌面 App（建議與 iPhone 一起使用同一個 HTTPS 網址）
+1. 將整個 V2 資料夾上傳到 GitHub Pages（部署方式見下方）。
+2. 用 Edge 開啟網站根網址後，點右上角「…」→「應用程式」→「將此網站安裝為應用程式」。
+   Chrome 可在網址列右側安裝圖示，或「⋮」→「儲存並分享」→「安裝頁面為應用程式」（選單名稱可能因版本略有不同）。
+3. 安裝後可從 Windows 開始功能表／桌面捷徑開啟。
+
+三、iPhone 安裝方式（需要先部署 HTTPS 網址）
+1. iPhone 開啟 Safari（不要用 LINE／Facebook 內建瀏覽器）。
+2. 輸入已部署網站網址，進入首頁後點「開啟 iPhone 版」。
+3. 點 Safari 的「分享」圖示（方框向上箭頭）。
+4. 往下找到「加入主畫面」。
+5. 名稱可保留「隨身刷題」，確認加入。
+6. 回到 iPhone 主畫面，點新圖示即可使用。若出現「以網頁 App 開啟／Open as Web App」，保持開啟。
+
+四、GitHub Pages 部署（免費方案可用公開儲存庫）
+1. Windows 開啟 https://github.com/ ，註冊或登入。
+2. 右上角「+」→「New repository」。
+3. Repository name 輸入 judicial-quiz，選 Public，按 Create repository。
+4. 在新儲存庫頁面按「Add file」→「Upload files」。
+5. 把本 ZIP 解壓縮後，進入「司法四等隨身刷題室_V2」資料夾，將裡面的 index.html、windows 資料夾、iphone 資料夾拖曳上傳（不要只上傳外層資料夾）。
+6. 下方按「Commit changes」。
+7. 點儲存庫上方「Settings」→左側「Pages」。
+8. 在「Build and deployment」的 Source 選「Deploy from a branch」。
+9. Branch 選「main」，資料夾選「/(root)」，按 Save。
+10. 等待部署完成，Pages 頁面會顯示網站網址，格式通常是 https://你的帳號.github.io/judicial-quiz/ 。
+11. Windows 用 Edge 開啟該網址；iPhone 用 Safari 開啟同一網址。
+
+官方 GitHub 指引：
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+五、重要提醒
+- GitHub Pages 網站會公開在網路上。此專案不含個人帳號或密碼；不要把私人資料上傳到公開儲存庫。
+- 題庫、筆記、錯題與統計目前存在裝置瀏覽器 localStorage，不會跨 Windows / iPhone 自動同步。要轉移資料，請在舊裝置「題庫管理→匯出備份」，再在新裝置「匯入 JSON」。
+- 請勿清除 Safari／Edge／Chrome 的網站資料，否則可能刪除本機紀錄。
+- 官方 CSV 匯入功能只會篩選考選部公開來源索引並列出 PDF 連結，並非自動下載 PDF、擷取題幹、答案及逐選項解析。正式可刷題題庫仍需逐題整理與核對。
+- 111～115 年是範圍篩選條件，不代表每年都有執達員考試紀錄；以考選部實際資料為準。
